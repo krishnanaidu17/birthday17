@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title> Birthday Surprise</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+<!-- INTRO SCREEN -->
+
+<div id="introScreen">
+
+    <div class="intro-content">
+
+        <h1>🎉 Happy Birthday 🎉</h1>
+
+        <h2 id="introName">
+
+            Sathvika
+
+        </h2>
+
+        <p>
+
+            Preparing your magical surprise...
+
+        </p>
+
+    </div>
+
+</div>
+<!-- LOADER -->
+
+<div id="loader">
+
+<div class="loader-ring"></div>
+
+<h2>Preparing Something Special...</h2>
+
+</div>
+
+<!-- CURSOR GLOW -->
+
+<div id="cursorGlow"></div>
+
+<!-- BACKGROUND -->
+
+<div class="background">
+
+<div class="gradient-one"></div>
+
+<div class="gradient-two"></div>
+
+<div class="gradient-three"></div>
+
+</div>
+
+<!-- STARS -->
+
+<div class="stars">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+<div class="shooting-stars">
+
+    <span class="shooting-star"></span>
+
+    <span class="shooting-star"></span>
+
+    <span class="shooting-star"></span>
+
+</div>
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="glass-card">
+
+<h3>✨ A Special Surprise ✨</h3>
+
+<h1>
+
+Happy Birthday
+
+</h1>
+
+<h2 id="personName">
+    Sathvika
+
+</h2>
+
+<p>
+
+Today is not just another day...
+
+the day my a angel was born..
+
+Cake motam tinakunda koncham migillivu..
+
+Happy birthday..
+
+</p>
+
+<button id="startBtn">
+
+Start Surprise
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+</div>
+
+</section>
+<!-- ==========================================
+        COUNTDOWN
+=========================================== -->
+
+<section class="countdown hidden" id="countdown">
+
+    <div class="countdown-card">
+
+        <h2>Get Ready...</h2>
+
+        <div id="countNumber">
+
+            3
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+        GIFT SECTION
+=========================================== -->
+
+<section class="gift-section hidden" id="giftSection">
+
+    <div class="gift-wrapper">
+
+        <h2>Your Surprise Awaits</h2>
+
+        <p>Tap the gift to open it.</p>
+
+        <div class="gift-box" id="giftBox">
+
+            <div class="gift-lid"></div>
+
+            <div class="gift-body"></div>
+
+            <div class="gift-ribbon vertical"></div>
+
+            <div class="gift-ribbon horizontal"></div>
+
+            <div class="gift-bow">🎀</div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+        FIREWORKS
+=========================================== -->
+
+<canvas id="fireworksCanvas"></canvas>
+<!-- ==========================================
+        MUSIC
+=========================================== -->
+
+<audio id="birthdayMusic" loop>
+
+    <source
+    src="music/birthday.mp3"
+    type="audio/mpeg">
+
+</audio>
+<!-- ==========================================
+        SPARKLES
+=========================================== -->
+
+<div class="sparkles">
+
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+<span>✨</span>
+
+</div>
+<!-- ==========================================
+        PHASE 3 - BIRTHDAY CELEBRATION
+=========================================== -->
+
+<section class="birthday-section hidden" id="birthdaySection">
+
+    <div class="birthday-overlay"></div>
+
+    <!-- Floating Balloons -->
+
+    <div class="balloons">
+
+        <span class="balloon red"></span>
+        <span class="balloon blue"></span>
+        <span class="balloon yellow"></span>
+        <span class="balloon green"></span>
+        <span class="balloon pink"></span>
+        <span class="balloon purple"></span>
+
+    </div>
+
+    <!-- Floating Stars -->
+
+    <div class="birthday-stars">
+
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+        <span>⭐</span>
+        <span>✨</span>
+
+    </div>
+
+    <!-- Main Title -->
+
+    <div class="birthday-content">
+
+        <h3 class="birthday-subtitle">
+
+            🎉 Today Is Your Day 🎉
+
+        </h3>
+
+        <h1 class="birthday-title">
+
+            Happy Birthday
+
+        </h1>
+
+        <h2 class="birthday-name">
+
+            <span id="birthdayPerson">
+
+                SAthvika
+
+            </span>
+
+        </h2>
+
+        <p class="birthday-message">
+
+            Wishing you endless happiness,
+            Laddu
+
+            unforgettable memories,
+            
+            success,
+            and lots of love.
+
+            May every dream you have
+            come true.
+
+        </p>
+
+    </div>
+
+    <!-- Premium Cake -->
+
+    <div class="cake-area">
+
+        <div class="cake">
+
+            <!-- Candles -->
+
+            <div class="candles">
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+            </div>
+
+            <!-- Cake Layers -->
+
+            <div class="cake-top"></div>
+
+            <div class="cake-middle"></div>
+
+            <div class="cake-bottom"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Celebration Button -->
+
+    <button
+        id="celebrateBtn"
+        class="celebrate-btn">
+
+        🎂 Celebrate 🎂
+
+    </button>
+<!-- ==========================================
+        PHOTO MEMORIES
+=========================================== -->
+
+<div class="memory-section">
+
+    <h2 class="memory-title">
+
+        📸 Beautiful Memories
+
+    </h2>
+
+    <p class="memory-subtitle">
+
+        Every picture tells a beautiful story.
+
+    </p>
+
+    <div class="memory-gallery">
+
+        <div class="memory-card">
+
+            <img src="images/IMG_20260714_214742.jpg" alt="Memory 1">
+
+            <div class="memory-overlay">
+
+                <h3>Beautiful Eyes 😊</h3>
+
+            </div>
+
+        </div>
+
+        <div class="memory-card">
+
+            <img src="images/1000093598.jpg" alt="Memory 2">
+
+            <div class="memory-overlay">
+
+                <h3>Unforgettable Moment ❤️</h3>
+
+            </div>
+
+        </div>
+
+    
+    </div>
+
+</div>
+
+<!-- ==========================================
+        QUOTES
+=========================================== -->
+
+<div class="quote-section">
+
+    <div class="quote-card">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <p>
+
+            "May your birthday be filled with
+            happiness, laughter,
+            love, and unforgettable memories."
+
+        </p>
+
+    </div>
+
+    <div class="quote-card">
+
+        <i class="fa-solid fa-star"></i>
+
+        <p>
+
+            "Keep shining like the brightest
+            star in the sky."
+
+        </p>
+
+    </div>
+
+    <div class="quote-card">
+
+        <i class="fa-solid fa-gift"></i>
+
+        <p>
+
+            "Today is your day.
+            Smile more,
+            Eat Full,
+            and enjoy every second."
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+        FLOATING ICONS
+=========================================== -->
+
+<div class="floating-icons">
+
+    <span>🎈</span>
+
+    <span>🎉</span>
+
+    <span>🎂</span>
+
+    <span>🎁</span>
+
+    <span>💖</span>
+
+    <span>🌟</span>
+
+    <span>🥳</span>
+
+    <span>🎊</span>
+
+</div>
+<!-- ==========================================
+        SPECIAL LETTER
+=========================================== -->
+
+<div class="letter-section">
+
+    <h2 class="letter-title">
+
+        💌 A Special Letter For You
+
+    </h2>
+
+    <div class="letter-card">
+
+        <div class="letter-content">
+
+            <p id="typingMessage">
+
+                Dear <span id="letterName">Sathvika</span>,
+
+            </p>
+
+            <p>
+
+                On this beautiful day, I just want to remind you that your my favourite.
+                and be happiest my beautiful angel.
+
+            </p>
+
+            <p>
+
+                May this birthday bring you laddu body and big bugglu.
+
+            </p>
+
+            <p>
+
+                happiest birthday my favorate best friend.
+
+            </p>
+
+            <p>
+
+                Wishing you a life filled with laughter,
+                unforgettable memories,
+                endless love,
+                and beautiful surprises.
+
+            </p>
+
+            <h3 class="signature">
+
+                ❤️ Happy Birthday ❤️
+
+            </h3>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+        WISHES
+=========================================== -->
+
+<div class="wish-container">
+
+    <div class="wish-card">
+
+        🎂 May your life always be sweet like this cake.
+
+    </div>
+
+    <div class="wish-card">
+
+        🌟 May every dream become reality.
+
+    </div>
+
+    <div class="wish-card">
+
+        🎉 Keep smiling and keep shining.
+
+    </div>
+
+    <div class="wish-card">
+
+        ❤️ Wishing you endless happiness.
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+        FINAL SURPRISE
+=========================================== -->
+
+<div class="final-surprise">
+
+    <h2>
+
+        🎁 One More Surprise
+
+    </h2>
+
+    <p>
+
+        Thank you for being my friend.
+        May today become one of your happiest memories.
+
+    </p>
+
+    <button
+        id="finalSurpriseBtn"
+        class="final-btn">
+
+        Open Final Surprise ✨
+
+    </button>
+
+</div>
+
+<!-- ==========================================
+        REPLAY
+=========================================== -->
+
+<div class="replay-section">
+
+    <button
+        id="replayBtn"
+        class="replay-btn">
+
+        🔄 Replay Surprise
+
+    </button>
+
+</div>
+
+<!-- ==========================================
+        FOOTER
+=========================================== -->
+
+<footer class="birthday-footer">
+
+    <h3>
+
+        Made with ❤️ especially for you.
+
+    </h3>
+
+    <p>
+
+        Happy Birthday • Have a Wonderful Year Ahead 🎉
+
+    </p>
+
+</footer>
+</section>
+<script src="script.js"></script>
+
+</body>
+
+</html>
